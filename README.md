@@ -6,7 +6,7 @@ Caprice32 is an emulator for the Amstrad CPC 8-bit home computer series. It fait
 
 ### License
 
-GPLv2
+GPL-2.0-or-later
 
 ### Icon
 

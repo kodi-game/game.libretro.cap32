@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <addon id="game.libretro.cap32"
 		name="Amstrad - CPC/GX4000 (Caprice32)"
-		version="4.5.4.55"
+		version="4.5.4.56"
 		provider-name="Ulrich Doewich, dantoine">
 	<requires>
 		<import addon="game.libretro" version="1.0.0"/>
@@ -20,7 +20,7 @@
 		<savestate_features>serialized</savestate_features>
 	</extension>
 	<extension point="xbmc.addon.metadata">
-		<license>GPLv2</license>
+		<license>GPL-2.0-or-later</license>
 		<platform>@PLATFORM@</platform>
 		<source>https://github.com/kodi-game/game.libretro.cap32</source>
 		<assets>
